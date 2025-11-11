@@ -1,0 +1,5 @@
+{
+  "name": "Outil d'Aide à la péréquation -SSP- ",
+  "description": "Une application pour gérer la péréquation des plants forestiers depuis les pépinières vers les périmètres de reboisement, en priorisant l'approvisionnement local par DRANEF.",
+  "requestFramePermissions": []
+}
